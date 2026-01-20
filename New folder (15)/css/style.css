@@ -1,0 +1,37 @@
+.first-section{
+    text-align: center;
+    padding-top: 100px;
+}
+.icon{
+    color: blue;
+}
+.second-section{
+    
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+
+}
+.card1{
+    background-color:whitesmoke;
+    
+}
+.icons{
+    width: 45px;
+    height: 45px;
+    border: 2px double blue;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.section3{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+}
+
+
